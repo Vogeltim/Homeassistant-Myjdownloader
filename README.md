@@ -1,7 +1,26 @@
 # MyJDownloader Integration for Home Assistant
 
-![Tests](https://github.com/doudz/homeassistant-myjdownloader/workflows/Tests/badge.svg)
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
+myjdownloader integration for home assistant
+
+![Tests](https://github.com/doudz/homeassistant-myjdownloader/workflows/Tests/badge.svg) [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
+
+## Table of contents
+
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Removal](#removal)
+- [Entities](#entities)
+- [Actions](#actions)
+- [`myjdownloader.add_links`](#myjdownloaderaddlinks)
+- [Deprecated actions](#deprecated-actions)
+- [Examples](#examples)
+- [How data is updated](#how-data-is-updated)
+- [Known limitations](#known-limitations)
+- [Troubleshooting](#troubleshooting)
+- [Development](#development)
+
+---
 
 Monitor and control your [JDownloader](https://jdownloader.org/) instances from Home Assistant through
 [MyJDownloader](https://my.jdownloader.org/), the remote access service of JDownloader. See what your
@@ -220,3 +239,11 @@ copy `live/.env.example` to `live/.env` and use a dedicated MyJDownloader test a
 ```bash
 docker compose -f live/docker-compose.yml up -d
 ```
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
